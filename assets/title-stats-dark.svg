@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="64" viewBox="0 0 840 64" role="img" aria-label="GitHub Stats">
+<path d="M0 34H290M550 34H840" stroke="#2a2c3a"/>
+<path d="M290 34h22M528 34h22" stroke="#e7c793"/>
+<text x="420" y="43" text-anchor="middle" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="27" font-style="italic" fill="#f5f4f8">GitHub Stats</text>
+</svg>

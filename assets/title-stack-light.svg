@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="64" viewBox="0 0 840 64" role="img" aria-label="Tech Stack">
+<path d="M0 34H290M550 34H840" stroke="#e0dcd3"/>
+<path d="M290 34h22M528 34h22" stroke="#8f622c"/>
+<text x="420" y="43" text-anchor="middle" font-family="Fraunces,Georgia,'Times New Roman',serif" font-size="27" font-style="italic" fill="#12131b">Tech Stack</text>
+</svg>
