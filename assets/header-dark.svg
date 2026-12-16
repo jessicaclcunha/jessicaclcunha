@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Jéssica Cunha, software engineer focused on frontend">
+<defs>
+<radialGradient id="a" cx="1" cy="0" r=".75"><stop stop-color="#b9a4f5" stop-opacity=".28"/><stop offset="1" stop-color="#b9a4f5" stop-opacity="0"/></radialGradient>
+<radialGradient id="b" cx="0" cy="1" r=".65"><stop stop-color="#e7c793" stop-opacity=".24"/><stop offset="1" stop-color="#e7c793" stop-opacity="0"/></radialGradient>
+<linearGradient id="t" x1="0" x2="1"><stop stop-color="#b9a4f5"/><stop offset="1" stop-color="#e7c793"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="340" rx="24"/></clipPath>
+</defs>
+<style>.serif{font-family:Fraunces,Georgia,'Times New Roman',serif}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}.sans{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<g clip-path="url(#c)">
+<rect width="1200" height="340" fill="#0c0d12"/>
+<g stroke="#2a2c3a" stroke-opacity=".6" fill="none"><path d="M48 0V340"/><path d="M96 0V340"/><path d="M144 0V340"/><path d="M192 0V340"/><path d="M240 0V340"/><path d="M288 0V340"/><path d="M336 0V340"/><path d="M384 0V340"/><path d="M432 0V340"/><path d="M480 0V340"/><path d="M528 0V340"/><path d="M576 0V340"/><path d="M624 0V340"/><path d="M672 0V340"/><path d="M720 0V340"/><path d="M768 0V340"/><path d="M816 0V340"/><path d="M864 0V340"/><path d="M912 0V340"/><path d="M960 0V340"/><path d="M1008 0V340"/><path d="M1056 0V340"/><path d="M1104 0V340"/><path d="M1152 0V340"/><path d="M0 48H1200"/><path d="M0 96H1200"/><path d="M0 144H1200"/><path d="M0 192H1200"/><path d="M0 240H1200"/><path d="M0 288H1200"/><path d="M0 336H1200"/></g>
+<rect width="1200" height="340" fill="url(#a)"/><rect width="1200" height="340" fill="url(#b)"/>
+<path d="M72 99h34" stroke="#e7c793" stroke-width="2"/>
+<text class="mono" x="120" y="104" font-size="15" letter-spacing="4" fill="#b9a4f5">SOFTWARE ENGINEER · FRONTEND</text>
+<text class="serif" x="68" y="200" font-size="78" font-weight="500" fill="#f5f4f8">Jéssica <tspan font-style="italic" fill="url(#t)">Cunha.</tspan></text>
+<text class="sans" x="72" y="252" font-size="22" fill="#babdcc">Building interfaces with React · Ponte de Lima, Portugal</text>
+<g fill="none" stroke-width="2"><path class="s" style="animation-delay:0.0s" stroke="#b9a4f5" d="M780 116Q970 116 1128 116"><animate attributeName="d" dur="3.2s" repeatCount="indefinite" values="M780 116Q954 100 1128 116;M780 116Q954 132 1128 116;M780 116Q954 100 1128 116" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></path><path class="s" style="animation-delay:-0.9s" stroke="#e7c793" d="M780 152Q970 152 1128 152"><animate attributeName="d" dur="2.7s" repeatCount="indefinite" values="M780 152Q954 141 1128 152;M780 152Q954 163 1128 152;M780 152Q954 141 1128 152" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></path><path class="s" style="animation-delay:-1.8s" stroke="#b9a4f5" d="M780 188Q970 188 1128 188"><animate attributeName="d" dur="2.3s" repeatCount="indefinite" values="M780 188Q954 180 1128 188;M780 188Q954 196 1128 188;M780 188Q954 180 1128 188" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></path><path class="s" style="animation-delay:-2.7s" stroke="#e7c793" d="M780 224Q970 224 1128 224"><animate attributeName="d" dur="1.9s" repeatCount="indefinite" values="M780 224Q954 219 1128 224;M780 224Q954 229 1128 224;M780 224Q954 219 1128 224" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/></path></g>
+<g fill="#babdcc" fill-opacity=".55"><circle cx="780" cy="116" r="4"/><circle cx="1128" cy="116" r="4"/><circle cx="780" cy="152" r="4"/><circle cx="1128" cy="152" r="4"/><circle cx="780" cy="188" r="4"/><circle cx="1128" cy="188" r="4"/><circle cx="780" cy="224" r="4"/><circle cx="1128" cy="224" r="4"/></g>
+</g>
+<rect x=".5" y=".5" width="1199" height="339" rx="24" fill="none" stroke="#2a2c3a"/>
+</svg>

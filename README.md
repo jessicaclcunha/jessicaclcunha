@@ -1,34 +1,54 @@
-# More about me
-🎓**Software Engineering Student** at the **University of Minho**
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jessicaclcunha) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jessicaclcunha03@gmail.com) 
-
-# 💻 Tech Stack:
-
 <div align="center">
 
-  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Haskell](https://img.shields.io/badge/Haskell-5e5086?style=plastic&logo=haskell&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=plastic&logo=vuedotjs&logoColor=%234FC08D) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=plastic&logo=mariadb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=plastic&logo=cmake&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Jéssica Cunha, software engineer focused on frontend" width="100%"></picture>
+
+<br><br>
+
+<a href="https://linkedin.com/in/jessicaclcunha"><img src="https://img.shields.io/badge/LinkedIn-5f3ed0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:jessicaclcunha03@gmail.com"><img src="https://img.shields.io/badge/Email-5f3ed0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://pure-prosper.vercel.app"><img src="https://img.shields.io/badge/PureProsper-5f3ed0?style=for-the-badge&logo=vercel&logoColor=white" alt="PureProsper"></a>
 
 </div>
 
+<br>
 
-# 📊 GitHub Stats:
+## About
+
+I'm a software engineer focused on **frontend**, working mostly with React.
+
+- 💼 &nbsp;Professional internship at **MESTRECLIQUE**, since October
+- 🎓 &nbsp;MSc in Informatics Engineering at the **University of Minho**
+- 🔬 &nbsp;Dissertation: a **SHACL validator for OWL ontologies**
+
+## Featured project
+
+### [PureProsper](https://pure-prosper.vercel.app)
+
+A personal finance app to track income and expenses, set budgets and follow savings goals.
+
+`React` `Vite` `Supabase` `PostgreSQL` `Chart.js` &nbsp;·&nbsp; [Live app ↗](https://pure-prosper.vercel.app) &nbsp;·&nbsp; [Code ↗](https://github.com/jessicaclcunha/PureProsper)
+
+## Stack
 
 <div align="center">
 
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jessicaclcunha&theme=rose&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,js,vue,tailwind,html,css,vite,figma&theme=dark"><img src="https://skillicons.dev/icons?i=react,ts,js,vue,tailwind,html,css,vite,figma&theme=light" alt="React, TypeScript, JavaScript, Vue.js, Tailwind CSS, HTML, CSS, Vite, Figma"></picture>
 
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jessicaclcunha&theme=rose&hide_border=false&include_all_commits=true&count_private=false)
-  
-  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=jessicaclcunha&theme=rose&hide_border=false)
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,java,c,cpp,haskell,postgres,mysql,supabase,git&theme=dark"><img src="https://skillicons.dev/icons?i=py,java,c,cpp,haskell,postgres,mysql,supabase,git&theme=light" alt="Python, Java, C, C++, Haskell, PostgreSQL, MySQL, Supabase, Git"></picture>
 
 </div>
 
+## Activity
 
-## Contributions
+<div align="center">
 
-![snake gif](https://raw.githubusercontent.com/jessicaclcunha/jessicaclcunha/output/github-contribution-grid-snake.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jessicaclcunha&include_all_commits=true&show_icons=true&title_color=b9a4f5&text_color=babdcc&icon_color=e7c793&bg_color=00000000&hide_border=true"><img src="https://github-readme-stats.vercel.app/api?username=jessicaclcunha&include_all_commits=true&show_icons=true&title_color=5f3ed0&text_color=3e4258&icon_color=8f622c&bg_color=00000000&hide_border=true" alt="GitHub statistics" height="170"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jessicaclcunha&layout=compact&hide=roff,jupyter%20notebook&title_color=b9a4f5&text_color=babdcc&icon_color=e7c793&bg_color=00000000&hide_border=true"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jessicaclcunha&layout=compact&hide=roff,jupyter%20notebook&title_color=5f3ed0&text_color=3e4258&icon_color=8f622c&bg_color=00000000&hide_border=true" alt="Most used languages" height="170"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=jessicaclcunha&hide_border=true&background=00000000&ring=b9a4f5&fire=e7c793&currStreakLabel=b9a4f5&sideLabels=babdcc&currStreakNum=babdcc&sideNums=babdcc&dates=e7c793&stroke=00000000"><img src="https://streak-stats.demolab.com/?user=jessicaclcunha&hide_border=true&background=00000000&ring=5f3ed0&fire=8f622c&currStreakLabel=5f3ed0&sideLabels=3e4258&currStreakNum=3e4258&sideNums=3e4258&dates=8f622c&stroke=00000000" alt="Contribution streak" height="170"></picture>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jessicaclcunha/jessicaclcunha/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/jessicaclcunha/jessicaclcunha/output/github-contribution-grid-snake.svg" alt="Snake eating my contribution graph" width="100%"></picture>
+
+</div>
